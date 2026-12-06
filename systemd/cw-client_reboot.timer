@@ -1,0 +1,9 @@
+[Unit]
+Description=Run my-task 5 minutes after boot and every week
+
+[Timer]
+Unit=database-prune.service
+OnBootSec=5min
+
+[Install]
+WantedBy=timers.target

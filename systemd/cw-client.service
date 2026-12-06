@@ -1,0 +1,8 @@
+[Unit]
+Description=Certwarden client updater script
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/cw-client/update.sh

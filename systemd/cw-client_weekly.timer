@@ -1,0 +1,11 @@
+[Unit]
+Description=Run cw-client weekly
+
+[Timer]
+Unit=cw-client.service
+OnCalendar=weekly
+RandomizedDelaySec=1h
+AccuracySec=1m
+
+[Install]
+WantedBy=timers.target

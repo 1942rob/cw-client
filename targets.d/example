@@ -1,0 +1,12 @@
+cw_address     = "https://certwarden.example.com"
+
+cw_cert_name   = "myhost.example.com"
+cw_cert_apikey = "CERTIFICATE APIKEY HERE"
+
+cw_key_name    = "myhost.example.com"
+cw_key_apikey  = "KEY APIKEY HERE"
+
+ssl_cert_path  = "/opt/myapp/caddy/ssl-cert.pem"
+ssl_key_path   = "/opt/myapp/caddy/ssl-key.pem"
+
+reload_action  = "docker restart caddy"
