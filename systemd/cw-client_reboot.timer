@@ -1,8 +1,8 @@
 [Unit]
-Description=Run my-task 5 minutes after boot and every week
+Description=Trigger cw-client 5 minutes after boot
 
 [Timer]
-Unit=database-prune.service
+Unit=cw-client.service
 OnBootSec=5min
 
 [Install]

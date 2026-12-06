@@ -1,5 +1,5 @@
 [Unit]
-Description=Run cw-client weekly
+Description=Trigger cw-client weekly
 
 [Timer]
 Unit=cw-client.service
